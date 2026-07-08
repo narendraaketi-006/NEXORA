@@ -4,7 +4,6 @@ export default function Aurora() {
   return (
     <div className="fixed inset-0 z-0 overflow-hidden bg-[#050816]">
 
-      {/* Purple Aurora */}
       <div
         className="
         absolute
