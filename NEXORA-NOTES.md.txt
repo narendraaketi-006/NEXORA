@@ -1,0 +1,133 @@
+# NEXORA Notes
+
+## Components
+
+Every UI section should be its own component.
+
+Example:
+
+Navbar.tsx
+Hero.tsx
+Features.tsx
+DashboardPreview.tsx
+Testimonials.tsx
+Footer.tsx
+
+Benefits
+
+- reusable
+- easier debugging
+- cleaner code
+- scalable project
+# Hero Section Structure
+
+Hero sections usually contain:
+
+1. Badge
+2. Main Heading
+3. Description
+4. CTA Buttons
+5. Statistics
+6. Background Effects
+
+This order helps visitors quickly understand the product and decide whether to continue exploring.
+## Dashboard Preview
+
+A SaaS landing page should not only tell users what the product does—it should also show it.
+
+A dashboard preview helps users visualize the experience before they sign up.
+
+Benefits:
+- Builds trust
+- Looks professional
+- Increases engagement
+- Makes the product feel real
+## Component Splitting
+
+Large components become difficult to maintain.
+
+Instead of writing one 400-line Hero component,
+split it into smaller reusable parts.
+
+Benefits:
+
+- Easier debugging
+- Cleaner code
+- Better teamwork
+- Reusable components
+- Professional architecture
+
+## Separation of Concerns (SOC)
+
+One component should do one job.
+
+HeroBackground
+→ Only background
+
+HeroContent
+→ Only text
+
+HeroButtons
+→ Only buttons
+
+HeroStats
+→ Only statistics
+
+HeroDashboard
+→ Only dashboard
+
+Benefits
+
+- Easier debugging
+- Easier maintenance
+- Reusable code
+- Better teamwork
+
+Every startup has a visual identity.
+
+Apple → Apple Logo
+
+OpenAI → Spiral
+
+GitHub → Octocat
+
+NEXORA → AI Career Nexus
+
+The AI Core becomes the center of every experience.
+
+Everything connects to it.
+
+# NEXORA
+
+## Completed
+
+✅ Navbar
+
+✅ Hero Background
+
+✅ Hero Orb
+
+---
+
+## Current Sprint
+
+Sprint 2
+
+Current Task
+
+- HeroContent
+- HeroDashboard
+
+---
+
+## Future Ideas
+
+- Career DNA
+- AI Twin
+- Voice Mentor
+
+---
+
+## Bugs
+
+none
