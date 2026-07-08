@@ -75,7 +75,7 @@ export default function Footer() {
           text-gray-500
           "
         >
-          © 2026 NEXORA. The Ascent begins here.
+          © 2026 July NEXORA. The Ascent begins here.
         </p>
 
 
